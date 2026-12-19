@@ -62,7 +62,7 @@ def duration(text):
 
 def plain(text):
     """Strip the few LaTeX idioms used in the YAML."""
-    return text.replace("\\-", "").replace("\\%", "%").replace("''", "'")
+    return text.replace("\\-", "").replace("\\%", "%").replace("\\&", "&").replace("''", "'")
 
 
 def en(rec, field):
